@@ -34,8 +34,9 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | | | | |
+| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` |NiavoFah |chatgpt| `termine`| ef88530dbaff107207e558bcf5ed9b795d57cb83,e17d8fa953bc1526eeb81bfebcf53fbc0c39a1f0,4bff612e71bb2596491797603795ce3c2a8bba9f|
 | 1 | Table `categorie`, menu issu de la base | Hyacinth | | `terminé` | `1eb5b51` |
+| 1 | Table `categorie`, menu issu de la base | | | | |
 | 2 | Table `produit`, liste des produits d'une catégorie | | | | |
 | 3 | Fiche produit | | | | |
 | 4 | Backoffice : ajout et liste | | | | |
@@ -52,10 +53,12 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 | Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
 |---|---|---|---|---|---|---|---|---|
 | *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
-| | | | | | | | | |
-| | | | | | | | | |
-| | | | | | | | | |
+
+|15/12/2026 | 14:51 | 14:54 | RANDRIAMANANJARA Dimbiniavo Fahendrena| 0 | Installation de FlightPHP avec Composer | composer.json, composer.lock| ef88530dbaff107207e558bcf5ed9b795d57cb83| OK|
+|15/12/2026 | 15:00|	15:30 |	RANDRIAMANANJARA Dimbiniavo Fahendrena | 0| Copie des ressources du template Hexashop dans `public/assets`| public/assets/| e17d8fa953bc1526eeb81bfebcf53fbc0c39a1f0| OK|
+|15/12/2026 | 15:30|16:00 | 	RANDRIAMANANJARA Dimbiniavo Fahendrena| 0| Création de la structure MVC, des vues, du header, du footer et du layout |  `public/index.php`, `app/views/layout.php`, `app/views/home.php`, `app/views/partials/header.php`, `app/views/partials/footer.php` | 4bff612e71bb2596491797603795ce3c2a8bba9f| OK|
 | 15/12/2026 | 16:10 | 16:33 | RALISON Valimbavaka Hyacinth | 1 | creation du fichier `data/shop.db`, creation de la table `categorie`, inserer les categories | `data/shop.db`, `sql/schema.sql` | `1eb5b51` | ok |
+|15/12/2026 | | | | | | | | |
 
 ---
 
@@ -67,28 +70,30 @@ Un bloc par prompt. Copier le modèle.
 
 ### Prompt n° 1
 
-- **Date et heure :**
-- **Auteur :** Prénom NOM
-- **Outil et modèle :** (exemple : Claude Sonnet, ChatGPT, GitHub Copilot)
-- **Étape concernée :**
-- **Objectif visé :**
+- **Date et heure :** 
+- **Auteur :** RANDRIAMANANJARA Dimbiniavo Fahendrena
+- **Outil et modèle :** Chatgpt
+- **Étape concernée :** 0
+- **Objectif visé :**Présenter le sujet de l'examen et expliquer les consignes du professeur concernant Git et la documentation.
 
 **Prompt envoyé :**
 
 ```text
-(coller ici le prompt complet)
+c'est un examen pour moi et mon binôme en utilisant git, le prof nous demande de noter les étapes dans doc.md avec les prompts envoyés à l'IA, etc.
 ```
 
 **Réponse de l'IA (résumé en 2 à 5 lignes) :**
 
-> ...
+> ...Analyse du sujet d'examen et des consignes du professeur.
+Explication de l'organisation du travail avec Git et de la documentation des étapes.
+Proposition d'une méthode pour enregistrer les prompts et les contributions de chaque membre
 
-**Utilisation de la réponse :** `utilisée telle quelle` / `utilisée après modification` / `rejetée`
+**Utilisation de la réponse :** `utilisée après modification` 
 
-- **Modifications faites par l'étudiant et raison :**
-- **Vérification :** comment la réponse a été testée (exécution, test dans le navigateur, lecture du code)
-- **Fichier(s) et commit concernés :**
-- **Explication personnelle :** expliquer en 2 phrases le fonctionnement du code obtenu, avec les mots de l'étudiant
+- **Modifications faites par l'étudiant et raison :**Adaptation des explications et des étapes selon la structure du projet et les consignes données par le professeur.
+- **Vérification :**  Vérification de la structure du projet, des fichiers créés et des commits dans GitHub Desktop.
+- **Fichier(s) et commit concernés :**ef88530dbaff107207e558bcf5ed9b795d57cb83,e17d8fa953bc1526eeb81bfebcf53fbc0c39a1f0,4bff612e71bb2596491797603795ce3c2a8bba9f
+- **Explication personnelle :** Git permet d'enregistrer les changements du projet. Le journal permet de suivre les tâches réalisées pendant l'examen.
 
 ### Prompt n° 2
 
