@@ -34,9 +34,8 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` |NiavoFah |chatgpt| `termine`| ef88530dbaff107207e558bcf5ed9b795d57cb83,e17d8fa953bc1526eeb81bfebcf53fbc0c39a1f0,4bff612e71bb2596491797603795ce3c2a8bba9f|
+| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` |NiavoFah |chatgpt| `termine`| `4bff612`,`e17d8fa`,`4bff612`|
 | 1 | Table `categorie`, menu issu de la base | Hyacinth | | `terminé` | `1eb5b51` |
-| 1 | Table `categorie`, menu issu de la base | | | | |
 | 2 | Table `produit`, liste des produits d'une catégorie | | | | |
 | 3 | Fiche produit | | | | |
 | 4 | Backoffice : ajout et liste | | | | |
@@ -53,10 +52,9 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 | Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
 |---|---|---|---|---|---|---|---|---|
 | *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
-
-|15/12/2026 | 14:51 | 14:54 | RANDRIAMANANJARA Dimbiniavo Fahendrena| 0 | Installation de FlightPHP avec Composer | composer.json, composer.lock| ef88530dbaff107207e558bcf5ed9b795d57cb83| OK|
-|15/12/2026 | 15:00|	15:30 |	RANDRIAMANANJARA Dimbiniavo Fahendrena | 0| Copie des ressources du template Hexashop dans `public/assets`| public/assets/| e17d8fa953bc1526eeb81bfebcf53fbc0c39a1f0| OK|
-|15/12/2026 | 15:30|16:00 | 	RANDRIAMANANJARA Dimbiniavo Fahendrena| 0| Création de la structure MVC, des vues, du header, du footer et du layout |  `public/index.php`, `app/views/layout.php`, `app/views/home.php`, `app/views/partials/header.php`, `app/views/partials/footer.php` | 4bff612e71bb2596491797603795ce3c2a8bba9f| OK|
+|15/12/2026 | 14:51| 	14:54| 	RANDRIAMANANJARA Dimbiniavo Fahendrena| 0|	Installation de FlightPHP avec Composer | composer.json, composer.lock| `4bff612`| OK|
+|15/12/2026 | 15:00|	15:30 |	RANDRIAMANANJARA Dimbiniavo Fahendrena | 0| Copie des ressources du template Hexashop dans `public/assets`| `public/assets/`| `e17d8fa`| OK|
+|15/12/2026 | 15:30|16:00 | 	RANDRIAMANANJARA Dimbiniavo Fahendrena| 0| Création de la structure MVC, des vues, du header, du footer et du layout|`public/index.php, app/views/layout.php, app/views/home.php, app/views/partials/header.php, app/views/partials/footer.php` | `4bff612`| OK|
 | 15/12/2026 | 16:10 | 16:33 | RALISON Valimbavaka Hyacinth | 1 | creation du fichier `data/shop.db`, creation de la table `categorie`, inserer les categories | `data/shop.db`, `sql/schema.sql` | `1eb5b51` | ok |
 |15/12/2026 | | | | | | | | |
 
