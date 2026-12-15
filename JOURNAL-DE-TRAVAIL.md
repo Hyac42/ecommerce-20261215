@@ -10,19 +10,19 @@
 
 | Champ | Valeur |
 |---|---|
-| Promotion / groupe | |
-| Date du TD | |
-| Dépôt Git (URL) | https://... |
+| Promotion / groupe | 19/B |
+| Date du TD |15/12/2026 |
+| Dépôt Git (URL) | https://github.com/Hyac42/ecommerce-20261215.git |
 | Branche rendue | `main` |
 | Dernier commit rendu (hash) | |
-| Lien vers le dépôt public ou accès donné à l'enseignant | |
+| Lien vers le dépôt public ou accès donné à l'enseignant |https://github.com/Hyac42/ecommerce-20261215.git |
 
 ### Membres du groupe
 
 | N° | Nom | Prénom | Numéro d'étudiant | E-mail | Identifiant Git (pseudo et e-mail des commits) |
 |---|---|---|---|---|---|
-| 1 | | | | | |
-| 2 | | | | | |
+| 1 | Ralison | Valimbavaka Hyacinth | ETU004881 | ralisonhyacinth@gmail.com | Hyac42 ralisonhyacinth@gmail.com|
+| 2 | Randriamananjara | Dimbiniavo Fahendrena | ETU004856 | randriamananjarafahendrena@gmail.com | NiavoFah randriamananjarafahendrena@gmail.com|
 
 > L'identifiant Git doit correspondre aux auteurs des commits (`git config user.name` et `git config user.email`). Chaque membre fait ses propres commits depuis son compte.
 
