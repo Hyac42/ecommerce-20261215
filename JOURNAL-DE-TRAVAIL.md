@@ -67,28 +67,30 @@ Un bloc par prompt. Copier le modèle.
 
 ### Prompt n° 1
 
-- **Date et heure :**
-- **Auteur :** Prénom NOM
-- **Outil et modèle :** (exemple : Claude Sonnet, ChatGPT, GitHub Copilot)
-- **Étape concernée :**
-- **Objectif visé :**
+- **Date et heure :** 
+- **Auteur :** RANDRIAMANANJARA Dimbiniavo Fahendrena
+- **Outil et modèle :** Chatgpt
+- **Étape concernée :** 0
+- **Objectif visé :**Présenter le sujet de l'examen et expliquer les consignes du professeur concernant Git et la documentation.
 
 **Prompt envoyé :**
 
 ```text
-(coller ici le prompt complet)
+c'est un examen pour moi et mon binôme en utilisant git, le prof nous demande de noter les étapes dans doc.md avec les prompts envoyés à l'IA, etc.
 ```
 
 **Réponse de l'IA (résumé en 2 à 5 lignes) :**
 
-> ...
+> ...Analyse du sujet d'examen et des consignes du professeur.
+Explication de l'organisation du travail avec Git et de la documentation des étapes.
+Proposition d'une méthode pour enregistrer les prompts et les contributions de chaque membre
 
-**Utilisation de la réponse :** `utilisée telle quelle` / `utilisée après modification` / `rejetée`
+**Utilisation de la réponse :** `utilisée après modification` 
 
-- **Modifications faites par l'étudiant et raison :**
-- **Vérification :** comment la réponse a été testée (exécution, test dans le navigateur, lecture du code)
-- **Fichier(s) et commit concernés :**
-- **Explication personnelle :** expliquer en 2 phrases le fonctionnement du code obtenu, avec les mots de l'étudiant
+- **Modifications faites par l'étudiant et raison :**Adaptation des explications et des étapes selon la structure du projet et les consignes données par le professeur.
+- **Vérification :**  Vérification de la structure du projet, des fichiers créés et des commits dans GitHub Desktop.
+- **Fichier(s) et commit concernés :**ef88530dbaff107207e558bcf5ed9b795d57cb83,e17d8fa953bc1526eeb81bfebcf53fbc0c39a1f0,4bff612e71bb2596491797603795ce3c2a8bba9f
+- **Explication personnelle :** Git permet d'enregistrer les changements du projet. Le journal permet de suivre les tâches réalisées pendant l'examen.
 
 ### Prompt n° 2
 
